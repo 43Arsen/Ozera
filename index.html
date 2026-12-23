@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Почему загрязняются озёра</title>
+<meta name="claude:search" content="Страница на русском языке о причинах загрязнения озёр. Можно выбрать источник загрязнения и увидеть, как меняется вода, узнать о цветении воды и о том, как помочь. Простая экологическая инфографика.">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef5f4;--ink:#102f36;--line:#b5cfce;--card:#fff;--accent:#0b6e75;--on:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c2026;--ink:#e3f0ee;--line:#2c4e55;--card:#143039;--accent:#7fd0cc;--on:#0c2026}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c2026;--ink:#e3f0ee;--line:#2c4e55;--card:#143039;--accent:#7fd0cc;--on:#0c2026}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Golos Text',system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:32px 18px}
+h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,9vw,4rem);margin:0 0 12px}
+h2{font-size:1.8rem;margin:48px 0 12px}
+.lake{--w:#3fa7c4;height:180px;margin:20px 0 14px;border-radius:0 0 50% 50%/0 0 100% 100%;background:linear-gradient(var(--w),#0d3b4c);transition:background .3s;border-top:6px solid var(--w)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;padding:8px 14px;border:1px solid var(--accent);border-radius:99px;background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);color:var(--on)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#info{background:var(--card);padding:16px;border-radius:12px;min-height:130px}
+ol,ul{padding-left:22px}li{margin-bottom:8px}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+section h2{margin-top:24px}
+#log div{background:var(--card);padding:10px 14px;border-radius:12px;margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+#log .me{margin-left:15%;border:1px solid var(--accent)}
+form{display:flex;gap:8px}input{flex:1;min-width:0;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#burger{position:fixed;top:env(safe-area-inset-top,0);left:0;margin:10px;z-index:3;width:46px;height:42px;padding:0;border-radius:10px;background:var(--card);font-size:24px;line-height:1}
+nav{position:fixed;top:0;bottom:0;left:0;z-index:2;width:min(270px,80vw);margin:0;padding:calc(70px + env(safe-area-inset-top,0px)) 14px 14px;flex-direction:column;flex-wrap:nowrap;overflow:auto;background:var(--card);box-shadow:4px 0 24px #0006}
+nav:not([hidden]){display:flex}
+nav button{text-align:left;border-radius:10px}
+main{padding-top:68px}
+nav[hidden]{display:none}
+#burger span{display:block;width:22px;height:3px;margin:4px auto;background:currentColor;border-radius:2px;pointer-events:none}
+#burger{left:auto;right:0}
+nav{left:auto;right:0;box-shadow:-4px 0 24px #0006;transition:transform .3s ease,visibility .3s}
+nav[hidden]{display:flex;visibility:hidden;transform:translateX(105%)}
+#burger span{transition:transform .3s,opacity .3s}
+#burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#burger[aria-expanded=true] span:nth-child(2){opacity:0}
+#burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(prefers-reduced-motion:reduce){nav,#burger span{transition:none}}
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;overflow-wrap:break-word}
+main{width:100%;max-width:760px;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+h1{font-size:clamp(2rem,8vw,3.8rem)}
+button,input,summary{min-height:44px;touch-action:manipulation}
+details{background:var(--card);border-radius:12px;padding:0 14px;margin:8px 0}
+summary{padding:10px 0;cursor:pointer;font-weight:600}
+.lake{height:clamp(130px,30vw,220px)}
+@media(max-width:420px){body{font-size:16px}#btns button{flex:1 1 40%}form{flex-direction:column}input{flex:none;width:100%}#log .me{margin-left:8%}}
+@media(min-width:1000px){body{font-size:18px}main{max-width:840px}}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Меню разделов" aria-expanded="false"><span></span><span></span><span></span></button>
+<main><h1>Почему загрязняются озёра</h1><nav hidden><button data-t="0" aria-pressed="true">Причины</button><button data-t="1" aria-pressed="false">Цветение</button><button data-t="2" aria-pressed="false">Последствия</button><button data-t="3" aria-pressed="false">Как помочь</button><button data-t="4" aria-pressed="false">Чат</button></nav><section><p>Вода в озере обновляется медленно, иногда десятки и сотни лет. Поэтому всё, что в него попадает, надолго остаётся в воде и донном иле.</p><h2>Что попадает в воду</h2>
+<p>Выберите источник и посмотрите, что происходит с озером.</p>
+<div class="lake" id="lake" role="img" aria-label="Озеро в разрезе"></div>
+<div class="btns" id="btns"></div>
+<p id="info" aria-live="polite">Чистое озеро: прозрачная вода, много кислорода, рыба и растения живут в равновесии.</p>
+
+<h2>Естественные причины</h2><p>Озёра стареют и без человека: реки и дожди приносят ил и питательные вещества, в воде гниют листья. Обычно это длится веками и тысячелетиями, а деятельность людей может ускорить процесс до десятилетий.</p>
+<h2>Почему озеро уязвимее реки</h2><p>Река уносит загрязнения дальше, а в озере они задерживаются. Особенно страдают мелкие и непроточные водоёмы.</p><h2>Подробнее</h2><details><summary>Точечные и рассеянные источники</summary><p>Точечный источник можно показать на карте: труба завода или сток очистных. Рассеянный приходит со всей округи: с полей, дорог и дворов. Его труднее контролировать.</p></details><details><summary>Вырубка и распашка берегов</summary><p>Без растений почву легче смывает в воду. Она делает озеро мутным и несёт с собой удобрения.</p></details><details><summary>Донный ил</summary><p>Накопленный в иле фосфор может снова выходить в воду, особенно когда у дна мало кислорода. Поэтому озеро восстанавливается годами.</p></details></section><section hidden><h2>Как «зацветает» вода</h2>
+<ol>
+<li>В озеро попадают азот и фосфор из удобрений и стоков.</li>
+<li>Водоросли и цианобактерии начинают бурно расти.</li>
+<li>Они закрывают свет подводным растениям.</li>
+<li>Отмирая, они разлагаются, и бактерии расходуют кислород.</li>
+<li>Рыбе и другим обитателям становится нечем дышать.</li>
+</ol>
+<p>Этот процесс называется эвтрофикацией. В тёплую и тихую погоду он идёт быстрее.</p>
+
+<h2>Подробнее</h2><details><summary>Всегда ли зелёная вода опасна?</summary><p>Не всегда, но на глаз отличить безвредные водоросли от токсичных цианобактерий нельзя. При цветении лучше не заходить в воду.</p></details><details><summary>Поможет ли кипячение?</summary><p>Нет. Кипячение не разрушает надёжно токсины цианобактерий, такую воду пить нельзя.</p></details><details><summary>Что такое замор</summary><p>Это массовая гибель рыбы из-за нехватки кислорода. Летом он случается в тепле и после цветения, зимой подо льдом.</p></details></section><section hidden><h2>Последствия</h2><ul><li>Природа: гибнет рыба, исчезают подводные растения и чувствительные к грязи насекомые.</li><li>Здоровье: некоторые цианобактерии выделяют токсины, опасные для людей и животных.</li><li>Хозяйство: дороже очищать питьевую воду, страдают рыболовство и отдых.</li><li>Само озеро: накапливается ил, оно мелеет и постепенно зарастает.</li></ul>
+<h2>Признаки беды</h2><ul><li>Зелёная плёнка или «суп» в воде.</li><li>Неприятный запах.</li><li>Мёртвая рыба.</li><li>Пена или радужные пятна.</li></ul><p>В такой воде не купайтесь и не давайте пить животным.</p><h2>Примеры из жизни</h2><details><summary>Озеро Вашингтон, США</summary><p>В середине XX века оно мутнело из-за стоков. Когда их отвели от озера в 1960-х, вода заметно очистилась.</p></details><details><summary>Озеро Эри, Северная Америка</summary><p>Из-за фосфора оно сильно цвело в 1960–1970-х. Ограничения помогли, но позже цветение вернулось, во многом из-за стоков с полей.</p></details><details><summary>Байкал</summary><p>Вода здесь обновляется сотни лет. У берегов отмечают разрастание нитчатых водорослей, одна из вероятных причин — неочищенные стоки.</p></details></section><section hidden><h2>Как помочь озеру</h2>
+<ul>
+<li>Увозить с берега весь мусор.</li>
+<li>Не мыть машину у воды.</li>
+<li>Выбирать моющие средства без фосфатов.</li>
+<li>Не выливать масло, краску и химию в канализацию или на землю.</li>
+<li>Сохранять кусты и тростник у берега: они задерживают часть стоков.</li>
+<li>О сливах и свалках сообщать в местные природоохранные органы.</li>
+</ul>
+<h2>Что делают города и хозяйства</h2><details><summary>Очистные сооружения</summary><p>Удаляют из стоков органику, а при глубокой очистке также азот и фосфор.</p></details><details><summary>Буферные полосы</summary><p>Полоса трав, кустов и деревьев между полем и водой задерживает часть почвы и удобрений.</p></details><details><summary>Точное внесение удобрений</summary><p>Их вносят столько, сколько нужно растениям, и не перед сильным дождём.</p></details><details><summary>Восстановление озёр</summary><p>Сначала перекрывают источник загрязнения, затем при необходимости убирают ил или обогащают воду кислородом.</p></details></section><section hidden><h2>Спросите об озёрах</h2><div id="log" aria-live="polite"></div><p><input id="key" type="password" autocomplete="off" aria-label="Ключ xAI API" placeholder="Ваш ключ xAI API" style="width:100%"></p><form id="f"><input id="q" aria-label="Ваш вопрос" placeholder="Ваш вопрос" required><button>Отправить</button></form></section></main>
+<script>
+const data=[
+['Сельское хозяйство','#5f9e3a','Дожди смывают с полей удобрения, навоз и пестициды. Азот и фосфор вызывают цветение воды, а ядохимикаты вредят живым организмам.'],
+['Бытовые стоки','#7d8b52','Плохо очищенная канализация приносит органику, фосфаты и болезнетворные бактерии. Купаться и пить такую воду опасно.'],
+['Промышленность','#8a6a78','Сбросы предприятий могут содержать тяжёлые металлы и токсичные вещества. Они накапливаются в иле и рыбе.'],
+['Дороги и города','#6e7377','Ливни уносят с улиц нефтепродукты, соль, пыль от шин и мелкий мусор.'],
+['Мусор','#8c8a5e','Пластик разлагается очень долго и распадается на микрочастицы, которые глотают рыбы и птицы.'],
+['Воздух','#63809a','Выбросы труб и транспорта оседают на воду с дождём и снегом, даже вдали от городов.']];
+data.forEach(([n,c,t])=>{
+const b=document.createElement('button');
+b.textContent=n;b.setAttribute('aria-pressed','false');
+b.onclick=()=>{
+document.querySelectorAll('#btns button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.getElementById('lake').style.setProperty('--w',c);
+document.getElementById('info').textContent=t;
+};
+document.getElementById('btns').append(b);
+});
+
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('section').forEach((s,i)=>s.hidden=i!=b.dataset.t);
+document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
+const burger=document.getElementById('burger'),menu=document.querySelector('nav');
+function setMenu(o){menu.hidden=!o;burger.setAttribute('aria-expanded',o)}
+burger.onclick=()=>setMenu(menu.hidden);
+document.addEventListener('click',e=>{if(!menu.contains(e.target)&&e.target!==burger)setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+menu.addEventListener('click',e=>{if(e.target.dataset.t){setMenu(false);scrollTo(0,0)}});
+const keyInput=document.getElementById('key');
+const history=[{role:'system',content:'Ты помощник на сайте о загрязнении озёр. Отвечай кратко, по-русски.'}];
+const log=document.getElementById('log'),f=document.getElementById('f'),q=document.getElementById('q');
+function add(t,c){const d=document.createElement('div');d.className=c||'';d.textContent=t;log.append(d);return d}
+let busy=false;
+f.onsubmit=async e=>{e.preventDefault();const t=q.value.trim();if(!t||busy)return;if(!keyInput.value.trim()){keyInput.focus();return}busy=true;q.value='';add(t,'me');
+const out=add('Думаю…');history.push({role:'user',content:t});
+try{const r=await fetch('https://api.x.ai/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+keyInput.value.trim()},body:JSON.stringify({model:'grok-4.7',messages:history})});
+if(!r.ok)throw new Error('код '+r.status+' '+(await r.text()).slice(0,200));
+const a=(await r.json()).choices[0].message.content;out.textContent=a;history.push({role:'assistant',content:a});
+}catch(err){history.pop();out.textContent='Не удалось получить ответ: '+err.message}
+busy=false};
+</script>
+</body></html>
